@@ -8,7 +8,7 @@ Welcome to the Justaway-Ex wiki!
 - クローラー増設手順
 
 ## 将来やるかも知れないこと
-- Push通知のschemeをjustaway以外にする
+- Push通知のschemeをjustaway以外のものを設定する機能
 
 ## 深刻な問題
 - 維持費用
