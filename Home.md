@@ -1,5 +1,10 @@
 Welcome to the Justaway-Ex wiki!
 
+## 通知
+- https://github.com/Coccodrillo/apns
+- https://github.com/benmanns/goworker
+- https://github.com/kavu/go-resque
+
 ## 検討課題
 - revoke を検出してデータ消去を行う
 - 一定期間使われていないトークンの削除
