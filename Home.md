@@ -10,3 +10,6 @@ Welcome to the Justaway-Ex wiki!
 ## 将来やるかも知れないこと
 - 条件を満たすstreamingを受信した時にwebhookを投げる => クラウドストレージに画像入れたりソーシャルブックマークと連携したり...etc
 - webhook受けるサーバーは各位が作る、各自deploy to herokuすれば良さそう
+
+## 深刻な問題
+- 維持費用
